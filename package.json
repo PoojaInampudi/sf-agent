@@ -1,0 +1,23 @@
+{
+  "name": "sf-deployment-intelligence-agent",
+  "version": "1.0.0",
+  "description": "Salesforce Deployment Intelligence Agent — analyzes metadata and predicts deployment risks",
+  "type": "module",
+  "main": "cli.js",
+  "bin": {
+    "sf-agent": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "analyze": "node cli.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.54.0",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["salesforce", "deployment", "analysis", "ai", "apex", "lwc"],
+  "license": "MIT"
+}
